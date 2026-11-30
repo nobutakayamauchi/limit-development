@@ -49,6 +49,10 @@ Private reposも対象にする場合だけ、repository secret `FGE_REPO_INTAKE
 
 非公開repoの名前や説明をIssueに記録するのは、対象のIssue管理先も非公開と確認できた場合のみ。公開先では非公開候補を除外する。
 
+公開一覧には既存の `GITHUB_TOKEN` を使用する。ローカルの公開 dry-run はトークン省略可。
+dry-run の `candidates` と通常実行の `created_intakes` に表示する名前は公開候補のみ。`detected` はその実行でIssue作成対象になった候補の件数（既存Issueや候補の重複判定前）。
+private 一覧では公開設定を明示的に確認できた候補だけを扱い、internal と判定不明は除外する。
+
 Intake issue作成にはActionsの `GITHUB_TOKEN` を使う。
 同じrepo名の intake issue が既にあれば再作成しない。
 

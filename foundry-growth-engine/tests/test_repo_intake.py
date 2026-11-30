@@ -67,7 +67,7 @@ class RepoIntakeAPITests(unittest.TestCase):
         }), encoding="utf-8")
         self.repo = {
             "full_name": "me/new", "owner": {"login": "me"},
-            "created_at": "2026-08-19T08:00:00Z", "private": False,
+            "created_at": "2026-08-19T08:00:00Z", "private": False, "visibility": "public",
         }
 
     @staticmethod
@@ -114,9 +114,10 @@ class RepoIntakeAPITests(unittest.TestCase):
 
     def test_private_token_preserves_private_endpoint_and_owner_filter(self):
         os.environ.update(FGE_REPO_INTAKE_TOKEN="private-test-token", GITHUB_TOKEN="actions-test-token")
-        private_repo = {**self.repo, "private": True, "owner": {"login": "ME"}}
+        public_repo = {**self.repo, "owner": {"login": "ME"}}
+        private_repo = {**public_repo, "full_name": "me/private-fixture", "private": True, "visibility": "private"}
         other_repo = {**self.repo, "full_name": "other/hidden", "owner": {"login": "other"}}
-        self.urlopen.side_effect = [self.response([private_repo, other_repo])]
+        self.urlopen.side_effect = [self.response([public_repo, private_repo, other_repo])]
         self.assertEqual(self.run_main(), 0)
         self.assertEqual(json.loads(self.stdout.getvalue()), {"candidates": ["me/new"]})
         self.assertEqual(self.urlopen.call_count, 1)
@@ -167,17 +168,20 @@ class RepoIntakeAPITests(unittest.TestCase):
 
     def test_private_candidate_requires_a_private_issue_tracker(self):
         os.environ.update(FGE_REPO_INTAKE_TOKEN="fixture", GITHUB_TOKEN="actions-fixture")
-        candidate = {**self.repo, "private": True}
+        candidate = {**self.repo, "private": True, "visibility": "private"}
         for target_private in (False, True):
             with self.subTest(target_private=target_private):
                 self.urlopen.reset_mock()
-                responses = [[candidate, candidate], {"private": target_private}, []]
+                responses = [[candidate, candidate], {"private": target_private, "visibility": "private" if target_private else "public"}, []]
                 if target_private:
                     responses.append({"number": 1})
                 self.urlopen.side_effect = [self.response(payload) for payload in responses]
                 self.assertEqual(self.run_main(dry_run=False), 0)
                 posts = [req for req in self.requests() if req.get_method() == "POST"]
                 self.assertEqual(len(posts), int(target_private))
+                self.assertNotIn("me/new", self.stdout.getvalue() + self.stderr.getvalue())
+                if posts:
+                    self.assertEqual(json.loads(posts[0].data)["title"], "[FGE intake] me/new")
 
     def test_existing_intake_is_not_created_again(self):
         os.environ["GITHUB_TOKEN"] = "actions-test-token"
@@ -206,7 +210,8 @@ class RepoIntakeAPITests(unittest.TestCase):
                         "https://api.github.com/test", code, message, {},
                         self.response({"message": message}),
                     )
-                    with self.assertRaisesRegex(RuntimeError, f"GitHub API {code}:.*{message}"):
+                    reason = "rate limit" if "rate limit" in message.lower() else "request failed"
+                    with self.assertRaisesRegex(RuntimeError, f"GitHub API {code}: {reason}"):
                         self.run_main(dry_run=False)
                     self.assertEqual(self.urlopen.call_count, 1)
                     req = self.requests()[0]
@@ -222,13 +227,101 @@ class RepoIntakeAPITests(unittest.TestCase):
                 self.response({"message": "API rate limit exceeded"}),
             ),
         ]
-        with self.assertRaisesRegex(RuntimeError, "GitHub API 403:.*API rate limit exceeded"):
+        with self.assertRaisesRegex(RuntimeError, "GitHub API 403: rate limit"):
             self.run_main(dry_run=False)
         self.assertEqual(self.urlopen.call_count, 2)
         for req in self.requests():
             self.assertEqual(urllib.parse.urlsplit(req.full_url).path, "/users/me/repos")
             self.assertEqual(req.get_method(), "GET")
         self.assertEqual(self.stdout.getvalue(), "")
+
+    def test_uncertain_visibility_and_internal_repositories_stay_out_of_public_output(self):
+        os.environ.update(FGE_REPO_INTAKE_TOKEN="fixture", GITHUB_TOKEN="actions-fixture")
+        unknown = {**self.repo, "full_name": "me/hidden", "description": "hidden-description"}
+        unknown.pop("private")
+        internal = {**unknown, "visibility": "internal", "private": False}
+        incomplete = {**unknown, "private": False}
+        incomplete.pop("visibility")
+        for dry_run in (False, True):
+            with self.subTest(dry_run=dry_run):
+                self.urlopen.reset_mock()
+                responses = [[unknown, internal, incomplete, self.repo]]
+                if not dry_run:
+                    responses.extend([[], {"number": 1}])
+                self.urlopen.side_effect = [self.response(x) for x in responses]
+                self.assertEqual(self.run_main(dry_run=dry_run), 0)
+                for req in self.requests():
+                    if req.get_method() == "POST":
+                        self.assertEqual(json.loads(req.data)["title"], "[FGE intake] me/new")
+                        self.assertNotIn(b"hidden", req.data)
+                self.assertNotIn("hidden", self.stdout.getvalue() + self.stderr.getvalue())
+
+    def test_unconfirmed_issue_tracker_never_gets_a_private_issue(self):
+        os.environ.update(FGE_REPO_INTAKE_TOKEN="fixture", GITHUB_TOKEN="actions-fixture")
+        hidden = {**self.repo, "private": True, "visibility": "private"}
+        for target in ({}, {"private": True}, {"private": True, "visibility": "internal"}):
+            with self.subTest(target=target):
+                self.urlopen.reset_mock()
+                self.urlopen.side_effect = [self.response(item) for item in ([hidden], target, [])]
+                self.assertEqual(self.run_main(dry_run=False), 0)
+                self.assertEqual([r.get_method() for r in self.requests()], ["GET"] * 3)
+
+    def test_closed_intake_on_next_page_and_pr_title(self):
+        os.environ["GITHUB_TOKEN"] = "fixture"
+        new = {**self.repo, "full_name": "me/next"}
+        pr = {"title": "[FGE intake] me/next", "pull_request": {}}
+        closed = {"title": "[FGE intake] me/new", "state": "closed"}
+        self.urlopen.side_effect = [self.response(x) for x in (
+            [self.repo, new, new], [pr] * 100, [closed], {"number": 9},
+        )]
+        self.assertEqual(self.run_main(dry_run=False), 0)
+        reqs = self.requests()
+        self.assertIn("state=all", reqs[1].full_url)
+        self.assertIn("page=2", reqs[2].full_url)
+        self.assertEqual([json.loads(r.data)["title"] for r in reqs if r.data], ["[FGE intake] me/next"])
+
+    def test_failed_visibility_lookup_stops_before_any_post(self):
+        os.environ.update(FGE_REPO_INTAKE_TOKEN="fixture", GITHUB_TOKEN="actions-fixture")
+        private = {**self.repo, "full_name": "me/hidden", "private": True, "visibility": "private"}
+        error = urllib.error.HTTPError("https://api.github.com/test", 403, "Forbidden", {}, self.response({}))
+        self.urlopen.side_effect = [self.response([self.repo, private]), error]
+        with self.assertRaisesRegex(RuntimeError, "GitHub API 403"):
+            self.run_main(dry_run=False)
+        self.assertEqual([r.get_method() for r in self.requests()], ["GET", "GET"])
+        self.assertEqual(self.stdout.getvalue(), "")
+
+    def test_retry_after_interrupted_post_rechecks_issue_titles(self):
+        os.environ["GITHUB_TOKEN"] = "fixture"
+        lost = urllib.error.URLError("connection interrupted")
+        self.urlopen.side_effect = [self.response([self.repo]), self.response([]), lost]
+        with self.assertRaises(urllib.error.URLError):
+            self.run_main(dry_run=False)
+        self.assertEqual([r.get_method() for r in self.requests()], ["GET", "GET", "POST"])
+        self.urlopen.reset_mock()
+        self.urlopen.side_effect = [
+            self.response([self.repo]), self.response([{"title": "[FGE intake] me/new"}]),
+        ]
+        self.assertEqual(self.run_main(dry_run=False), 0)
+        self.assertEqual([r.get_method() for r in self.requests()], ["GET", "GET"])
+
+    def test_http_error_keeps_rate_hints_and_redacts_server_content(self):
+        import traceback
+        error = urllib.error.HTTPError(
+            "https://api.github.com/test", 403, "hidden-reason",
+            {"X-RateLimit-Remaining": "0", "Retry-After": "60", "X-RateLimit-Reset": "hidden-header"},
+            self.response({"message": "hidden-name", "errors": ["hidden-description"]}),
+        )
+        self.urlopen.side_effect = error
+        try:
+            self.run_main()
+        except RuntimeError:
+            trace = traceback.format_exc()
+        else:
+            self.fail("Expected an API error")
+        self.assertIn("GitHub API 403: rate limit", trace)
+        self.assertIn("Retry-After=60", trace)
+        self.assertIn("X-RateLimit-Remaining=0", trace)
+        self.assertNotIn("hidden", trace)
 
     def test_network_or_invalid_json_failure_does_not_access_issues(self):
         os.environ["GITHUB_TOKEN"] = "actions-test-token"
