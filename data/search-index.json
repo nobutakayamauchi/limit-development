@@ -1,6 +1,34 @@
 [
   {
     "kind": "UPDATE",
+    "id": "upd-9cad5bba756d",
+    "date": "2026-11-30",
+    "title": "limit-developmentを改善",
+    "summary": "limit-developmentの使い勝手や安定性に関わる変更を行いました。",
+    "project": "limit-development",
+    "type": "機能変更",
+    "tags": [
+      "limit-development",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-9cad5bba756d"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-aca76de85bed",
+    "date": "2026-11-30",
+    "title": "FOUNDRY GROWTH ENGINEを検証",
+    "summary": "FOUNDRY GROWTH ENGINEを検証しました。 仕事の記録から、更新情報・記事・開発日誌・SNS投稿案まで整え、公開前レビューまで準備する投稿支援ツールです。",
+    "project": "FOUNDRY GROWTH ENGINE",
+    "type": "研究・検証",
+    "tags": [
+      "FOUNDRY GROWTH ENGINE",
+      "研究・検証"
+    ],
+    "href": "../updates/#u-upd-aca76de85bed"
+  },
+  {
+    "kind": "UPDATE",
     "id": "upd-1187fadecbd1",
     "date": "2026-11-23",
     "title": "sales-catalogの方針を更新",
@@ -26,6 +54,20 @@
       "機能削除"
     ],
     "href": "../updates/#u-upd-527042d0c518"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-75dea9faa73a",
+    "date": "2026-11-18",
+    "title": "FOUNDRY GROWTH ENGINEを改善",
+    "summary": "FOUNDRY GROWTH ENGINEを改善しました。 仕事の記録から、更新情報・記事・開発日誌・SNS投稿案まで整え、公開前レビューまで準備する投稿支援ツールです。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "project": "FOUNDRY GROWTH ENGINE",
+    "type": "機能変更",
+    "tags": [
+      "FOUNDRY GROWTH ENGINE",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-75dea9faa73a"
   },
   {
     "kind": "UPDATE",
@@ -141,6 +183,22 @@
   },
   {
     "kind": "JOURNAL",
+    "id": "journal-2026-11-30",
+    "date": "2026-11-30",
+    "title": "limit-developmentを改善、ほか1件",
+    "summary": "limit-developmentの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『FOUNDRY GROWTH ENGINEを検証』もまとめています。",
+    "project": "FOUNDRY GROWTH ENGINE, limit-development",
+    "type": "開発日誌",
+    "tags": [
+      "FOUNDRY GROWTH ENGINE",
+      "limit-development",
+      "機能変更",
+      "研究・検証"
+    ],
+    "href": "../journal/2026-11-30.html"
+  },
+  {
+    "kind": "JOURNAL",
     "id": "journal-2026-11-23",
     "date": "2026-11-23",
     "title": "sales-catalogの方針を更新、ほか1件",
@@ -153,6 +211,20 @@
       "機能削除"
     ],
     "href": "../journal/2026-11-23.html"
+  },
+  {
+    "kind": "JOURNAL",
+    "id": "journal-2026-11-18",
+    "date": "2026-11-18",
+    "title": "FOUNDRY GROWTH ENGINEを改善",
+    "summary": "FOUNDRY GROWTH ENGINEを改善しました。 仕事の記録から、更新情報・記事・開発日誌・SNS投稿案まで整え、公開前レビューまで準備する投稿支援ツールです。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "project": "FOUNDRY GROWTH ENGINE",
+    "type": "開発日誌",
+    "tags": [
+      "FOUNDRY GROWTH ENGINE",
+      "機能変更"
+    ],
+    "href": "../journal/2026-11-18.html"
   },
   {
     "kind": "JOURNAL",
