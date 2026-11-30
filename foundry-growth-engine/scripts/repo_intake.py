@@ -121,8 +121,18 @@ def request_json(url: str, *, token: str | None = None, method: str = "GET", pay
             raw = resp.read().decode("utf-8")
             return json.loads(raw) if raw else None
     except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"GitHub API {exc.code}: {detail}") from exc
+        # A validation response can echo issue content. Only log safe diagnostics.
+        with exc:
+            body = exc.read(4096).decode("utf-8", errors="replace").lower()
+        headers = exc.headers or {}
+        limited = exc.code == 429 or headers.get("X-RateLimit-Remaining") == "0" or "rate limit" in body
+        reason = "rate limit" if limited else "request failed"
+        details = [reason]
+        for name in ("X-RateLimit-Remaining", "X-RateLimit-Reset", "Retry-After"):
+            value = headers.get(name, "")
+            if value.isascii() and value.isdecimal():
+                details.append(f"{name}={value}")
+        raise RuntimeError(f"GitHub API {exc.code}: {', '.join(details)}") from None
 
 
 def paged(url: str, token: str | None = None) -> list[dict[str, Any]]:
@@ -140,7 +150,9 @@ def paged(url: str, token: str | None = None) -> list[dict[str, Any]]:
     return results
 
 
-def list_source_repositories(owner: str, private_token: str | None) -> list[dict[str, Any]]:
+def list_source_repositories(
+    owner: str, private_token: str | None, *, public_token: str | None = None
+) -> list[dict[str, Any]]:
     if private_token:
         repos = paged(
             "https://api.github.com/user/repos?affiliation=owner&visibility=all&sort=created&direction=desc",
@@ -149,8 +161,10 @@ def list_source_repositories(owner: str, private_token: str | None) -> list[dict
         return [r for r in repos if (r.get("owner") or {}).get("login", "").lower() == owner.lower()]
 
     owner_q = urllib.parse.quote(owner, safe="")
+    # Authenticate public discovery without opting into private repository intake.
     return paged(
-        f"https://api.github.com/users/{owner_q}/repos?type=owner&sort=created&direction=desc"
+        f"https://api.github.com/users/{owner_q}/repos?type=owner&sort=created&direction=desc",
+        token=public_token,
     )
 
 
@@ -182,16 +196,33 @@ def main(argv: list[str] | None = None) -> int:
     private_token = os.getenv("FGE_REPO_INTAKE_TOKEN") or None
     issue_token = os.getenv("GITHUB_TOKEN") or ""
 
-    repos = list_source_repositories(config["owner"], private_token)
+    repos = list_source_repositories(config["owner"], private_token, public_token=issue_token or None)
     candidates = select_new_repositories(repos, config)
 
+    # The public endpoint only returns public repos. Mixed listings need explicit visibility.
+    default_visibility = None if private_token else "public"
+    public = [
+        r for r in candidates
+        if r.get("private") is False and r.get("visibility", default_visibility) == "public"
+    ]
+
     if args.dry_run:
-        print(json.dumps({"candidates": [r["full_name"] for r in candidates]}, ensure_ascii=False, indent=2))
+        print(json.dumps({"candidates": [r["full_name"] for r in public]}, ensure_ascii=False, indent=2))
         return 0
 
     if not issue_token:
         print("GITHUB_TOKEN is required to create FGE intake issues", file=sys.stderr)
         return 2
+
+    private = [
+        r for r in candidates
+        if r.get("private") is True and r.get("visibility") == "private"
+    ] if private_token else []
+    candidates = public
+    if private:
+        target = request_json(f"https://api.github.com/repos/{config['target_repo']}", token=issue_token)
+        if target.get("private") is True and target.get("visibility") == "private":
+            candidates = sorted(public + private, key=lambda r: parse_ts(r["created_at"]))
 
     existing = existing_issue_titles(config["target_repo"], issue_token)
     created: list[str] = []
@@ -200,7 +231,9 @@ def main(argv: list[str] | None = None) -> int:
         if title in existing:
             continue
         create_intake_issue(config["target_repo"], repo, issue_token)
-        created.append(repo["full_name"])
+        existing.add(title)
+        if repo.get("private") is False:
+            created.append(repo["full_name"])
 
     print(json.dumps({"detected": len(candidates), "created_intakes": created}, ensure_ascii=False))
     return 0
