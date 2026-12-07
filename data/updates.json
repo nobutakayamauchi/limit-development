@@ -1,5 +1,39 @@
 [
   {
+    "id": "upd-1e0da78424b5",
+    "source_id": "nobutakayamauchi/rts01-offer@121621dd0be9169ca0e4b84c7ad5f765e83ddf73",
+    "captured_at": "2026-12-07T12:02:46+09:00",
+    "type": "機能追加",
+    "project": "rts01-offer",
+    "title": "rts01-offerに機能を追加",
+    "summary": "rts01-offerで新しい機能を使えるようにしました。",
+    "tags": [
+      "rts01-offer",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts01-offer/commit/121621dd0be9169ca0e4b84c7ad5f765e83ddf73",
+    "article_score": 0.431,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-b029ce74b839",
+    "source_id": "nobutakayamauchi/RTS@8504b6914028a447b9507b46895a96de31621d01",
+    "captured_at": "2026-12-07T12:02:29+09:00",
+    "type": "機能変更",
+    "project": "RTS",
+    "title": "RTSを改善",
+    "summary": "RTSの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "RTS",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS/commit/8504b6914028a447b9507b46895a96de31621d01",
+    "article_score": 0.333,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-9cad5bba756d",
     "source_id": "nobutakayamauchi/limit-development@f93d9b77e74f0ee5dc2bef1455ee1725db930c9e",
     "captured_at": "2026-11-30T19:28:50+09:00",
