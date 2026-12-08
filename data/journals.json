@@ -134,23 +134,5 @@
       "新製品",
       "機能変更"
     ]
-  },
-  {
-    "date": "2026-11-08",
-    "title": "Ultimate-Loopの方針を更新",
-    "summary": "Ultimate-Loopの説明や運用方針を更新しました。",
-    "update_ids": [
-      "upd-b477f76bc5d2"
-    ],
-    "projects": [
-      "Ultimate-Loop"
-    ],
-    "types": [
-      "方針変更"
-    ],
-    "tags": [
-      "Ultimate-Loop",
-      "方針変更"
-    ]
   }
 ]
