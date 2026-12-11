@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "RTS-Signal-Feedsを公開、ほか3件",
+    "summary": "RTS-Signal-Feedsを新しく公開しました。 同じ日の開発記録として、『RTS-Signal-Feedsを改善』、『RTS-Signal-Feedsを改善』、『RTS-Signal-Feedsを改善』もまとめています。",
+    "update_ids": [
+      "upd-0d604e585cd3",
+      "upd-ba30f7f97dfd",
+      "upd-de1b2c950c84",
+      "upd-4bfc50ad265a"
+    ],
+    "projects": [
+      "RTS-Signal-Feeds"
+    ],
+    "types": [
+      "新製品",
+      "機能変更"
+    ],
+    "tags": [
+      "RTS-Signal-Feeds",
+      "新製品",
+      "機能変更"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "rts01-offerに機能を追加、ほか1件",
     "summary": "rts01-offerで新しい機能を使えるようにしました。 同じ日の開発記録として、『RTSを改善』もまとめています。",

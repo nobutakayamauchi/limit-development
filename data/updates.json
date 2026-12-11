@@ -1,5 +1,73 @@
 [
   {
+    "id": "upd-0d604e585cd3",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@8cc011416c52608356b55e0e310c6c05a5db2ee9",
+    "captured_at": "2026-12-11T05:58:13+09:00",
+    "type": "新製品",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsを公開",
+    "summary": "RTS-Signal-Feedsを新しく公開しました。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "新製品"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/8cc011416c52608356b55e0e310c6c05a5db2ee9",
+    "article_score": 0.561,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-ba30f7f97dfd",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@de721efb6f9181e79b190ff38b7d80c06703e366",
+    "captured_at": "2026-12-11T05:36:00+09:00",
+    "type": "機能変更",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsを改善",
+    "summary": "RTS-Signal-Feedsの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/e823f105a1f1d8b220bf9d894d03beaef1657b18,https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/de721efb6f9181e79b190ff38b7d80c06703e366",
+    "article_score": 0.344,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-de1b2c950c84",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@6b37903bb37534a5680051622b7ffb8439074fdc",
+    "captured_at": "2026-12-11T03:34:25+09:00",
+    "type": "機能変更",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsを改善",
+    "summary": "RTS-Signal-Feedsの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/6b37903bb37534a5680051622b7ffb8439074fdc",
+    "article_score": 0.255,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-4bfc50ad265a",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@6a079313704e41d4052b5de691afd88174871232",
+    "captured_at": "2026-12-11T02:54:25+09:00",
+    "type": "機能変更",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsを改善",
+    "summary": "RTS-Signal-Feedsの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/6a079313704e41d4052b5de691afd88174871232",
+    "article_score": 0.256,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-1e0da78424b5",
     "source_id": "nobutakayamauchi/rts01-offer@121621dd0be9169ca0e4b84c7ad5f765e83ddf73",
     "captured_at": "2026-12-07T12:02:46+09:00",
