@@ -1,5 +1,22 @@
 [
   {
+    "id": "upd-86ba96a3803c",
+    "source_id": "nobutakayamauchi/limit-development@9e98f03d3f3b1d22a310f75ff86f2a0237418b38",
+    "captured_at": "2026-12-16T13:17:18+09:00",
+    "type": "機能追加",
+    "project": "limit-development",
+    "title": "limit-developmentに機能を追加",
+    "summary": "limit-developmentで新しい機能を使えるようにしました。",
+    "tags": [
+      "limit-development",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/limit-development/commit/9e98f03d3f3b1d22a310f75ff86f2a0237418b38",
+    "article_score": 0.27,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-0d604e585cd3",
     "source_id": "nobutakayamauchi/RTS-Signal-Feeds@8cc011416c52608356b55e0e310c6c05a5db2ee9",
     "captured_at": "2026-12-11T05:58:13+09:00",

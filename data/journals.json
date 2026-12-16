@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "limit-developmentに機能を追加",
+    "summary": "limit-developmentで新しい機能を使えるようにしました。",
+    "update_ids": [
+      "upd-86ba96a3803c"
+    ],
+    "projects": [
+      "limit-development"
+    ],
+    "types": [
+      "機能追加"
+    ],
+    "tags": [
+      "limit-development",
+      "機能追加"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "RTS-Signal-Feedsを公開、ほか3件",
     "summary": "RTS-Signal-Feedsを新しく公開しました。 同じ日の開発記録として、『RTS-Signal-Feedsを改善』、『RTS-Signal-Feedsを改善』、『RTS-Signal-Feedsを改善』もまとめています。",

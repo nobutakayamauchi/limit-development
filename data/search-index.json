@@ -1,6 +1,20 @@
 [
   {
     "kind": "UPDATE",
+    "id": "upd-86ba96a3803c",
+    "date": "2026-12-16",
+    "title": "limit-developmentに機能を追加",
+    "summary": "limit-developmentで新しい機能を使えるようにしました。",
+    "project": "limit-development",
+    "type": "機能追加",
+    "tags": [
+      "limit-development",
+      "機能追加"
+    ],
+    "href": "../updates/#u-upd-86ba96a3803c"
+  },
+  {
+    "kind": "UPDATE",
     "id": "upd-0d604e585cd3",
     "date": "2026-12-11",
     "title": "RTS-Signal-Feedsを公開",
@@ -152,6 +166,20 @@
       "機能変更"
     ],
     "href": "../updates/#u-upd-75dea9faa73a"
+  },
+  {
+    "kind": "JOURNAL",
+    "id": "journal-2026-12-16",
+    "date": "2026-12-16",
+    "title": "limit-developmentに機能を追加",
+    "summary": "limit-developmentで新しい機能を使えるようにしました。",
+    "project": "limit-development",
+    "type": "開発日誌",
+    "tags": [
+      "limit-development",
+      "機能追加"
+    ],
+    "href": "../journal/2026-12-16.html"
   },
   {
     "kind": "JOURNAL",
