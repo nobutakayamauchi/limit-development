@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "update_ids": [
+      "upd-b02d4b954008"
+    ],
+    "projects": [
+      "rts-dev-protocol"
+    ],
+    "types": [
+      "機能変更"
+    ],
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "limit-developmentに機能を追加",
     "summary": "limit-developmentで新しい機能を使えるようにしました。",

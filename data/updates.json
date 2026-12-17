@@ -1,5 +1,22 @@
 [
   {
+    "id": "upd-b02d4b954008",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@711067ec68bc16446a76a689f6fcbbd17ef14d4c",
+    "captured_at": "2026-12-17T21:34:43+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/711067ec68bc16446a76a689f6fcbbd17ef14d4c,https://github.com/nobutakayamauchi/rts-dev-protocol/commit/bc0a2409ee103812b1fab7ac8741fa3459ec0ced",
+    "article_score": 0.404,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-86ba96a3803c",
     "source_id": "nobutakayamauchi/limit-development@9e98f03d3f3b1d22a310f75ff86f2a0237418b38",
     "captured_at": "2026-12-16T13:17:18+09:00",
