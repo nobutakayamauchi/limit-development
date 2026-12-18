@@ -168,20 +168,6 @@
     "href": "../updates/#u-upd-527042d0c518"
   },
   {
-    "kind": "UPDATE",
-    "id": "upd-75dea9faa73a",
-    "date": "2026-11-18",
-    "title": "FOUNDRY GROWTH ENGINEを改善",
-    "summary": "FOUNDRY GROWTH ENGINEを改善しました。 仕事の記録から、更新情報・記事・開発日誌・SNS投稿案まで整え、公開前レビューまで準備する投稿支援ツールです。 同じ1時間内の関連変更1件も、この更新にまとめています。",
-    "project": "FOUNDRY GROWTH ENGINE",
-    "type": "機能変更",
-    "tags": [
-      "FOUNDRY GROWTH ENGINE",
-      "機能変更"
-    ],
-    "href": "../updates/#u-upd-75dea9faa73a"
-  },
-  {
     "kind": "JOURNAL",
     "id": "journal-2026-12-17",
     "date": "2026-12-17",
@@ -270,19 +256,5 @@
       "機能削除"
     ],
     "href": "../journal/2026-11-23.html"
-  },
-  {
-    "kind": "JOURNAL",
-    "id": "journal-2026-11-18",
-    "date": "2026-11-18",
-    "title": "FOUNDRY GROWTH ENGINEを改善",
-    "summary": "FOUNDRY GROWTH ENGINEを改善しました。 仕事の記録から、更新情報・記事・開発日誌・SNS投稿案まで整え、公開前レビューまで準備する投稿支援ツールです。 同じ1時間内の関連変更1件も、この更新にまとめています。",
-    "project": "FOUNDRY GROWTH ENGINE",
-    "type": "開発日誌",
-    "tags": [
-      "FOUNDRY GROWTH ENGINE",
-      "機能変更"
-    ],
-    "href": "../journal/2026-11-18.html"
   }
 ]
