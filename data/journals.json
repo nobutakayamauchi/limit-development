@@ -1,20 +1,89 @@
 [
   {
-    "date": "2026-12-17",
-    "title": "rts-dev-protocolを改善",
-    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "date": "2026-12-20",
+    "title": "Ultimate-Loopの方針を更新、ほか2件",
+    "summary": "Ultimate-Loopの説明や運用方針を更新しました。 同じ1時間内の関連変更2件も、この更新にまとめています。 同じ日の開発記録として、『Ultimate-Loopを改善』、『Ultimate-Loopに機能を追加』もまとめています。",
     "update_ids": [
-      "upd-b02d4b954008"
+      "upd-acc4a139dc04",
+      "upd-e3d1ccfc7981",
+      "upd-7655f8199a3e"
     ],
     "projects": [
-      "rts-dev-protocol"
+      "Ultimate-Loop"
+    ],
+    "types": [
+      "方針変更",
+      "機能変更",
+      "機能追加"
+    ],
+    "tags": [
+      "Ultimate-Loop",
+      "方針変更",
+      "機能変更",
+      "機能追加"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Ultimate-Loopを改善、ほか1件",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。 同じ日の開発記録として、『Ultimate-Loopに機能を追加』もまとめています。",
+    "update_ids": [
+      "upd-c966daff1b96",
+      "upd-235341b5fb63"
+    ],
+    "projects": [
+      "Ultimate-Loop"
+    ],
+    "types": [
+      "機能変更",
+      "機能追加"
+    ],
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更",
+      "機能追加"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "update_ids": [
+      "upd-1657f0470029"
+    ],
+    "projects": [
+      "Ultimate-Loop"
     ],
     "types": [
       "機能変更"
     ],
     "tags": [
-      "rts-dev-protocol",
+      "Ultimate-Loop",
       "機能変更"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "rts-dev-protocolを改善、ほか2件",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。 同じ日の開発記録として、『Ultimate-Loopに機能を追加』、『Ultimate-Loopを改善』もまとめています。",
+    "update_ids": [
+      "upd-b02d4b954008",
+      "upd-747bcc689e53",
+      "upd-ca169a2ed59f"
+    ],
+    "projects": [
+      "Ultimate-Loop",
+      "rts-dev-protocol"
+    ],
+    "types": [
+      "機能変更",
+      "機能追加"
+    ],
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更",
+      "機能追加"
     ]
   },
   {
