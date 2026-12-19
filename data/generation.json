@@ -7,7 +7,7 @@
   "daily_intent_input": "daily-intents.limit-development.jsonl",
   "approved_daily_intents": 1,
   "expanded_journal_pages": 6,
-  "checked_at": "2026-12-19T11:18+09:00",
+  "checked_at": "2026-12-19T16:57+09:00",
   "repositories": [
     ".",
     "/tmp/fge-sources/Audience-Miner",
@@ -24,6 +24,7 @@
     "/tmp/fge-sources/RTS-Minimal-Runtime",
     "/tmp/fge-sources/RTS-Signal-Feeds",
     "/tmp/fge-sources/RTS-Skills-",
+    "/tmp/fge-sources/RTS-Talent-Registry",
     "/tmp/fge-sources/TRACE",
     "/tmp/fge-sources/Ultimate-Loop",
     "/tmp/fge-sources/WebAI-Bridge",
