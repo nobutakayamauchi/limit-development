@@ -1,5 +1,175 @@
 [
   {
+    "id": "upd-55a93d78abe8",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@474ce928e1eaa51f8ad0e828723e91199ce65d8c",
+    "captured_at": "2026-12-21T19:44:56+09:00",
+    "type": "方針変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopの方針を更新",
+    "summary": "Ultimate-Loopの説明や運用方針を更新しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "方針変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/474ce928e1eaa51f8ad0e828723e91199ce65d8c",
+    "article_score": 0.415,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-01905cd9603b",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@f49f72ac14f0faecaf32aa300c45da3e57c411a2",
+    "captured_at": "2026-12-21T19:44:47+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更3件も、この更新にまとめています。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/d558024bacc0be6e767018892a22e231ae925b76,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/f49f72ac14f0faecaf32aa300c45da3e57c411a2,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/a21159246c5b2ee0e72d2cbd116381a82834f4cc,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/4296178eb7df0052c0decd7a1928b08ff10058ef",
+    "article_score": 0.345,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-5b89daad51f8",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@b2ef62b52439a1c3b9de885d100183d336fbbf0a",
+    "captured_at": "2026-12-21T19:44:37+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/b2ef62b52439a1c3b9de885d100183d336fbbf0a",
+    "article_score": 0.396,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-ce0f30b58e7d",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@92b036fc41c207cdb3a80533f312b3c1351ae289",
+    "captured_at": "2026-12-21T19:44:34+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更2件も、この更新にまとめています。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/92b036fc41c207cdb3a80533f312b3c1351ae289,https://github.com/nobutakayamauchi/rts-dev-protocol/commit/80f32946f6756d8e6c818bcd3733f677616c969b,https://github.com/nobutakayamauchi/rts-dev-protocol/commit/dc1fa16520fd7db50af3263d89517e45bd511ed3",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-12b0405c40a3",
+    "source_id": "nobutakayamauchi/sales-catalog@eef03a2a1efbea7927492c2934c59542254d1061",
+    "captured_at": "2026-12-21T19:44:11+09:00",
+    "type": "方針変更",
+    "project": "sales-catalog",
+    "title": "sales-catalogの方針を更新",
+    "summary": "sales-catalogの説明や運用方針を更新しました。",
+    "tags": [
+      "sales-catalog",
+      "方針変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/sales-catalog/commit/eef03a2a1efbea7927492c2934c59542254d1061",
+    "article_score": 0.413,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-d62f157fe6eb",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@00d3893d5f7fa68729ca14c24bf935980c28912a",
+    "captured_at": "2026-12-21T19:44:04+09:00",
+    "type": "方針変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolの方針を更新",
+    "summary": "rts-dev-protocolの説明や運用方針を更新しました。",
+    "tags": [
+      "rts-dev-protocol",
+      "方針変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/00d3893d5f7fa68729ca14c24bf935980c28912a",
+    "article_score": 0.409,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-b8291a17bc6f",
+    "source_id": "nobutakayamauchi/WebAI-Bridge@aa058a7d484200985dafca7f031c7852f87738b4",
+    "captured_at": "2026-12-21T19:44:01+09:00",
+    "type": "研究・検証",
+    "project": "WebAI-Bridge",
+    "title": "WebAI-Bridgeを検証",
+    "summary": "WebAI-Bridgeが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "WebAI-Bridge",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/WebAI-Bridge/commit/aa058a7d484200985dafca7f031c7852f87738b4",
+    "article_score": 0.383,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-b86c8207ed44",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@7d0c11e1cf6deea72324941146b5118d1b9d384d",
+    "captured_at": "2026-12-21T16:52:42+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/7d0c11e1cf6deea72324941146b5118d1b9d384d,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/6dcc325ec34e8adf1633f5aa6859cef431dc38bc",
+    "article_score": 0.313,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-6d897ed33c60",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@bb3606a4468d94a3f3f1c1029e5ee623ae1d5a7d",
+    "captured_at": "2026-12-21T07:44:42+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/bb3606a4468d94a3f3f1c1029e5ee623ae1d5a7d",
+    "article_score": 0.22,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-bda541e3569a",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@281753829caa43b3f2c9e838fae0cc6318f36f63",
+    "captured_at": "2026-12-21T07:44:41+09:00",
+    "type": "機能追加",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/281753829caa43b3f2c9e838fae0cc6318f36f63",
+    "article_score": 0.272,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-569a7c850b71",
     "source_id": "nobutakayamauchi/Ultimate-Loop@56a605f2de40be7164e7759ea00ab7120a077504",
     "captured_at": "2026-12-20T13:50:06+09:00",
@@ -64,6 +234,23 @@
     ],
     "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/6d0eff96b6dc7b830445877c229553e4ec82d3a5",
     "article_score": 0.25,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-ba7e03f1446d",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@6bba52f00f94ad5fe217946a8d08a173d66133a8",
+    "captured_at": "2026-12-20T11:37:31+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/6bba52f00f94ad5fe217946a8d08a173d66133a8",
+    "article_score": 0.222,
     "article_candidate": false,
     "review_status": "pending"
   },
@@ -234,6 +421,23 @@
     ],
     "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/64ffcd20b631e541936ad0738a1e221364c89330",
     "article_score": 0.251,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-358c00799d4c",
+    "source_id": "nobutakayamauchi/sales-catalog@aff2a4c2413963a744fcf14e425e7a69c51451bb",
+    "captured_at": "2026-12-17T17:32:30+09:00",
+    "type": "方針変更",
+    "project": "sales-catalog",
+    "title": "sales-catalogの方針を更新",
+    "summary": "sales-catalogの説明や運用方針を更新しました。",
+    "tags": [
+      "sales-catalog",
+      "方針変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/sales-catalog/commit/aff2a4c2413963a744fcf14e425e7a69c51451bb",
+    "article_score": 0.317,
     "article_candidate": false,
     "review_status": "pending"
   },
