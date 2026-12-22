@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -13,6 +14,60 @@ from fge.core import build_update, INTENT_FORCE_ARTICLE
 HERE = Path(__file__).resolve()
 ROOT = HERE.parents[1]
 SCRIPT = ROOT / "scripts" / "day_session.py"
+
+
+class HikariPreviewTest(unittest.TestCase):
+    def preview(self, command, *extra, ok=True):
+        # No Git binary or ledger. Even error messages must exclude submitted values.
+        with tempfile.TemporaryDirectory() as tmp:
+            result = subprocess.run(
+                [sys.executable, "-IB", str(SCRIPT), command, "--preview",
+                 "--repo", "hidden-repo", "--records-dir", "hidden-folder",
+                 "--project", "HIKARI", "--summary", "hidden-draft",
+                 "--timezone", "hidden-zone", *extra],
+                cwd=tmp, env=dict(os.environ, PATH=""), text=True, capture_output=True,
+            )
+            self.assertEqual(list(Path(tmp).iterdir()), [])
+        self.assertNotIn("hidden", result.stdout + result.stderr)
+        self.assertNotIn("HIKARI", result.stdout + result.stderr)
+        self.assertEqual(result.returncode, 0 if ok else 2, result.stderr)
+        if not ok:
+            self.assertEqual(result.stdout, "")
+            self.assertIn("FGE_DAY_SESSION_ERROR", result.stderr)
+            return
+        self.assertEqual(result.stderr, "")
+        return json.loads(result.stdout)
+
+    def test_preview_reports_only_draft_categories(self):
+        for command, record_type, intent in [
+            ("checkpoint", "CHECKPOINT", "AUTO"),
+            ("article", "ARTICLE_CHECKPOINT", "FORCE_ARTICLE"),
+            ("end-day", "END_DAY", "AUTO"),
+        ]:
+            with self.subTest(command=command):
+                result = self.preview(command, "--media-ref", "hidden-media",
+                                      "--evidence-ref", "hidden-ref", "--source-type", "FIELD_CAPTURE")
+                self.assertEqual(result, {
+                    "status": "PREVIEW_ONLY", "record_type": record_type,
+                    "source_type": "FIELD_CAPTURE", "explicit_intent": intent,
+                    "media_state": "REFERENCED", "ledger_checked": False,
+                    "saved": False, "sealed": False,
+                })
+
+    def test_preview_rejects_bad_inputs_and_never_grants_a_commit(self):
+        for options in [
+            ("--commit",), ("--source-type", "hidden-invalid"), ("--hidden-extra",),
+            ("--project", " "), ("--summary", ""), ("--source-adapter", " "),
+            ("--session", " "), ("--media-ref", " "), ("--evidence-ref", ""),
+            ("--media-state", "NONE", "--media-ref", "hidden-media"),
+            ("--media-state", "PERSISTED"), ("--media-state", "INCOMPLETE"),
+        ]:
+            with self.subTest(options=options):
+                self.preview("end-day", *options, ok=False)
+        restored = self.preview("end-day", "--media-state", "PERSISTED",
+                                "--media-ref", "hidden-media", "--intent", "RECORD_ONLY")
+        self.assertEqual(restored["explicit_intent"], "RECORD_ONLY")
+        self.assertFalse(restored["sealed"])
 
 
 class DaySessionCLITest(unittest.TestCase):
@@ -68,6 +123,21 @@ class DaySessionCLITest(unittest.TestCase):
 
     def receipt(self, proc):
         return json.loads(proc.stdout)
+
+    def test_preview_leaves_a_sealed_session_and_staging_untouched(self):
+        sealed = self.receipt(self.run_cli("end-day", "--commit"))
+        path = self.repo / sealed["record_path"]
+        record = path.read_bytes()
+        (self.repo / "README.md").write_text("staged\n", encoding="utf-8")
+        self.git("add", "README.md")
+        staged = self.git("diff", "--cached").stdout
+        result = self.receipt(self.run_cli("checkpoint", "--preview"))
+        self.assertFalse(result["ledger_checked"])
+        self.assertEqual(path.read_bytes(), record)
+        self.assertEqual(list((self.repo / ".fge").rglob("*.json")), [path])
+        self.assertEqual(self.git("rev-parse", "HEAD").stdout.strip(), sealed["commit_sha"])
+        self.assertEqual(self.git("diff", "--cached").stdout, staged)
+        self.assertEqual(self.run_cli("checkpoint", "--commit", check=False).returncode, 2)
 
     def test_three_command_lifecycle_commits_and_seals(self):
         cp = self.receipt(self.run_cli("checkpoint", "--commit"))
