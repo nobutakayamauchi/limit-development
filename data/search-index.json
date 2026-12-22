@@ -1,6 +1,118 @@
 [
   {
     "kind": "UPDATE",
+    "id": "upd-7081b394db84",
+    "date": "2026-12-22",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "project": "Ultimate-Loop",
+    "type": "研究・検証",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "href": "../updates/#u-upd-7081b394db84"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-24c4c54a6cab",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-24c4c54a6cab"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-ddba6a86cb13",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-ddba6a86cb13"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-6c7e8ffeb427",
+    "date": "2026-12-22",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-6c7e8ffeb427"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-2721ff80c690",
+    "date": "2026-12-22",
+    "title": "RTS-Signal-Feedsを改善",
+    "summary": "RTS-Signal-Feedsの使い勝手や安定性に関わる変更を行いました。",
+    "project": "RTS-Signal-Feeds",
+    "type": "機能変更",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-2721ff80c690"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-943284f68c19",
+    "date": "2026-12-22",
+    "title": "limit-developmentを改善",
+    "summary": "limit-developmentの使い勝手や安定性に関わる変更を行いました。",
+    "project": "limit-development",
+    "type": "機能変更",
+    "tags": [
+      "limit-development",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-943284f68c19"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-5974c3a2d3d2",
+    "date": "2026-12-22",
+    "title": "RTS-AGEを改善",
+    "summary": "RTS-AGEの使い勝手や安定性に関わる変更を行いました。",
+    "project": "RTS-AGE",
+    "type": "機能変更",
+    "tags": [
+      "RTS-AGE",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-5974c3a2d3d2"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-5f074ecc049e",
+    "date": "2026-12-22",
+    "title": "render-workerを改善",
+    "summary": "render-workerの使い勝手や安定性に関わる変更を行いました。",
+    "project": "render-worker",
+    "type": "機能変更",
+    "tags": [
+      "render-worker",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-5f074ecc049e"
+  },
+  {
+    "kind": "UPDATE",
     "id": "upd-55a93d78abe8",
     "date": "2026-12-21",
     "title": "Ultimate-Loopの方針を更新",
@@ -516,6 +628,26 @@
       "機能削除"
     ],
     "href": "../updates/#u-upd-527042d0c518"
+  },
+  {
+    "kind": "JOURNAL",
+    "id": "journal-2026-12-22",
+    "date": "2026-12-22",
+    "title": "Ultimate-Loopを検証、ほか7件",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。 同じ日の開発記録として、『rts-dev-protocolを改善』、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "project": "RTS-AGE, RTS-Signal-Feeds, Ultimate-Loop, limit-development, render-worker, rts-dev-protocol",
+    "type": "開発日誌",
+    "tags": [
+      "RTS-AGE",
+      "RTS-Signal-Feeds",
+      "Ultimate-Loop",
+      "limit-development",
+      "render-worker",
+      "rts-dev-protocol",
+      "機能変更",
+      "研究・検証"
+    ],
+    "href": "../journal/2026-12-22.html"
   },
   {
     "kind": "JOURNAL",
