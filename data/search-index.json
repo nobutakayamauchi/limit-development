@@ -1,6 +1,118 @@
 [
   {
     "kind": "UPDATE",
+    "id": "upd-a0c35075c72c",
+    "date": "2026-12-22",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-a0c35075c72c"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-74a6a03b5984",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolの方針を更新",
+    "summary": "rts-dev-protocolの説明や運用方針を更新しました。",
+    "project": "rts-dev-protocol",
+    "type": "方針変更",
+    "tags": [
+      "rts-dev-protocol",
+      "方針変更"
+    ],
+    "href": "../updates/#u-upd-74a6a03b5984"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-89019a029926",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-89019a029926"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-c7746a635e44",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。",
+    "project": "rts-dev-protocol",
+    "type": "機能追加",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "href": "../updates/#u-upd-c7746a635e44"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-aeec4bce3900",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。",
+    "project": "rts-dev-protocol",
+    "type": "機能追加",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "href": "../updates/#u-upd-aeec4bce3900"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-10f9a348374c",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-10f9a348374c"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-43d77b585269",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "project": "rts-dev-protocol",
+    "type": "機能追加",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "href": "../updates/#u-upd-43d77b585269"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-5281690df83c",
+    "date": "2026-12-22",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-5281690df83c"
+  },
+  {
+    "kind": "UPDATE",
     "id": "upd-7081b394db84",
     "date": "2026-12-22",
     "title": "Ultimate-Loopを検証",
@@ -110,6 +222,20 @@
       "機能変更"
     ],
     "href": "../updates/#u-upd-5f074ecc049e"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-b6af571d48d9",
+    "date": "2026-12-22",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-b6af571d48d9"
   },
   {
     "kind": "UPDATE",
@@ -633,8 +759,8 @@
     "kind": "JOURNAL",
     "id": "journal-2026-12-22",
     "date": "2026-12-22",
-    "title": "Ultimate-Loopを検証、ほか7件",
-    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。 同じ日の開発記録として、『rts-dev-protocolを改善』、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "title": "Ultimate-Loopを改善、ほか16件",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『rts-dev-protocolの方針を更新』、『rts-dev-protocolを改善』、『rts-dev-protocolに機能を追加』もまとめています。",
     "project": "RTS-AGE, RTS-Signal-Feeds, Ultimate-Loop, limit-development, render-worker, rts-dev-protocol",
     "type": "開発日誌",
     "tags": [
@@ -644,7 +770,9 @@
       "limit-development",
       "render-worker",
       "rts-dev-protocol",
+      "方針変更",
       "機能変更",
+      "機能追加",
       "研究・検証"
     ],
     "href": "../journal/2026-12-22.html"
