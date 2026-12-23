@@ -1,5 +1,56 @@
 [
   {
+    "id": "upd-a425245bdc0b",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@8ea2a893d5332f715aed2699a725eec0c5bdcdee",
+    "captured_at": "2026-12-24T06:05:57+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/8ea2a893d5332f715aed2699a725eec0c5bdcdee,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/0c8fc55480bc2db2cc6fb777ce825c948da0e10f",
+    "article_score": 0.329,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-bcf111859ea3",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@f781a4e5d0773d93eb8e22047b0c8db91814f1d9",
+    "captured_at": "2026-12-24T05:52:54+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/f781a4e5d0773d93eb8e22047b0c8db91814f1d9",
+    "article_score": 0.377,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-33e272023ad3",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@776290fa0b0943b8d6dea2a0d804ceb7b1df6103",
+    "captured_at": "2026-12-24T05:52:00+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/776290fa0b0943b8d6dea2a0d804ceb7b1df6103",
+    "article_score": 0.259,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-82a4935e6c00",
     "source_id": "nobutakayamauchi/render-worker@fc7b3f5ae183ecb38815b8ffded7e672e41c49a8",
     "captured_at": "2026-12-24T00:43:27+09:00",
@@ -302,6 +353,23 @@
     ],
     "raw_evidence_ref": "https://github.com/nobutakayamauchi/render-worker/commit/00d917f03544f51a0b546cecd042959e059b4185",
     "article_score": 0.18,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-87f61f1ca252",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@bf7ed6b2bca92ad829709434245d38f4cb60f300",
+    "captured_at": "2026-12-22T10:32:11+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/bf7ed6b2bca92ad829709434245d38f4cb60f300",
+    "article_score": 0.307,
     "article_candidate": false,
     "review_status": "pending"
   },
