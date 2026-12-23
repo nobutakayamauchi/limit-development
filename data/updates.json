@@ -1,5 +1,39 @@
 [
   {
+    "id": "upd-82a4935e6c00",
+    "source_id": "nobutakayamauchi/render-worker@fc7b3f5ae183ecb38815b8ffded7e672e41c49a8",
+    "captured_at": "2026-12-24T00:43:27+09:00",
+    "type": "機能変更",
+    "project": "render-worker",
+    "title": "render-workerを改善",
+    "summary": "render-workerの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "render-worker",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/render-worker/commit/fc7b3f5ae183ecb38815b8ffded7e672e41c49a8",
+    "article_score": 0.34,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-d6d07367f0a7",
+    "source_id": "nobutakayamauchi/render-worker@c3aef345f6acdc7935ae1f4eafdd235fda22c701",
+    "captured_at": "2026-12-23T22:44:54+09:00",
+    "type": "機能追加",
+    "project": "render-worker",
+    "title": "render-workerに機能を追加",
+    "summary": "render-workerで新しい機能を使えるようにしました。",
+    "tags": [
+      "render-worker",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/render-worker/commit/c3aef345f6acdc7935ae1f4eafdd235fda22c701",
+    "article_score": 0.36,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-a0c35075c72c",
     "source_id": "nobutakayamauchi/Ultimate-Loop@e654be65c22b00a0082efe3aed59e0b9957d2c49",
     "captured_at": "2026-12-22T21:26:00+09:00",
