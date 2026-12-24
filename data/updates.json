@@ -1,5 +1,39 @@
 [
   {
+    "id": "upd-48ec3f6b96d9",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@b2c118a8464fb37eaa25a5e6ef197288947e2da2",
+    "captured_at": "2026-12-24T18:25:56+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/b2c118a8464fb37eaa25a5e6ef197288947e2da2",
+    "article_score": 0.327,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-98182f393c67",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@27fec7336a48955f2d01ca429bf18df0826b692e",
+    "captured_at": "2026-12-24T17:21:56+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更2件も、この更新にまとめています。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/26e4213b925c863576324f97a24b03362ab3225f,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/27fec7336a48955f2d01ca429bf18df0826b692e,https://github.com/nobutakayamauchi/Ultimate-Loop/commit/a1ca852b6c9548bb8fbb73d38ee3f84b4219bf38",
+    "article_score": 0.328,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-a425245bdc0b",
     "source_id": "nobutakayamauchi/Ultimate-Loop@8ea2a893d5332f715aed2699a725eec0c5bdcdee",
     "captured_at": "2026-12-24T06:05:57+09:00",

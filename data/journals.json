@@ -1,9 +1,11 @@
 [
   {
     "date": "2026-12-24",
-    "title": "Ultimate-Loopを改善、ほか3件",
-    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。 同じ日の開発記録として、『Ultimate-Loopを検証』、『Ultimate-Loopを改善』、『render-workerを改善』もまとめています。",
+    "title": "Ultimate-Loopを改善、ほか5件",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『Ultimate-Loopを改善』、『Ultimate-Loopを改善』、『Ultimate-Loopを検証』もまとめています。",
     "update_ids": [
+      "upd-48ec3f6b96d9",
+      "upd-98182f393c67",
       "upd-a425245bdc0b",
       "upd-bcf111859ea3",
       "upd-33e272023ad3",
