@@ -110,7 +110,20 @@ Repo-local Codex skill:
 .agents/skills/fge-work-session/SKILL.md
 ```
 
-CLI examples:
+### 保存前に入力の種類だけ確認する
+
+利用者が明示して、リポジトリのルートから直接実行する例です。架空のデータを使います。引数は端末の履歴に残ることがあるため、秘密情報は渡さないでください。
+
+```sh
+python3 -IB foundry-growth-engine/scripts/day_session.py checkpoint --preview \
+  --project HIKARI --summary "架空のフレームを確認" --intent RECORD_ONLY
+```
+
+`--preview` は `checkpoint`、`article`、`end-day` の入力種別・必須値・メディア指定の整合を確認し、`PREVIEW_ONLY` を返します。Gitや台帳、参照先にアクセスせず、時刻・台帳の状態・保存可否は未確認です。保存、セッションの封印、公開は行いません。`--commit` は併用できません。
+
+### 保存する場合
+
+プレビューは保存の承認には使えません。`--preview` を外すと、`--commit` がなくてもローカルに記録を書き込みます。以下は対象台帳と内容を確認し、その都度ローカルコミットの明示承認を得た場合だけ使います。
 
 ```bash
 # ここまで保存
