@@ -1,5 +1,90 @@
 [
   {
+    "id": "upd-b65a104c2da4",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@980ee6c3400b0843e80c80766490c7214c6b7e15",
+    "captured_at": "2026-12-25T14:52:33+09:00",
+    "type": "機能変更",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsを改善",
+    "summary": "RTS-Signal-Feedsの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/980ee6c3400b0843e80c80766490c7214c6b7e15,https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/279f5aa6f282d9dc3ce6e4a02a8b2c291e2afc12",
+    "article_score": 0.344,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-7ed9be95715a",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@988142200af79cfbefbb0d3b0318012786c4ef7f",
+    "captured_at": "2026-12-25T14:45:33+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/988142200af79cfbefbb0d3b0318012786c4ef7f",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-2834cfe10178",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@5b6cffcc7e900dc5abd433a9a42785939a0fec90",
+    "captured_at": "2026-12-25T14:45:28+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/5b6cffcc7e900dc5abd433a9a42785939a0fec90",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-017eb6d9bc57",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@d8e10a2008ac62ce7c3e886c55cc71a45c9039e9",
+    "captured_at": "2026-12-25T13:36:42+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/d8e10a2008ac62ce7c3e886c55cc71a45c9039e9",
+    "article_score": 0.172,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-49f44dc6ba69",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@e101cfcc8b46525b6b1736c40eb8e00adea9d200",
+    "captured_at": "2026-12-25T13:36:41+09:00",
+    "type": "機能追加",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/e101cfcc8b46525b6b1736c40eb8e00adea9d200",
+    "article_score": 0.27,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-3fb063e18e90",
     "source_id": "nobutakayamauchi/Ultimate-Loop@e3c166e81e7b8288d969e014f100147c5591b9a0",
     "captured_at": "2026-12-24T21:29:44+09:00",
@@ -136,6 +221,23 @@
     "review_status": "pending"
   },
   {
+    "id": "upd-3a67fabe0742",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@233dc08d854c75044fb14ac298b2053a16a29ecc",
+    "captured_at": "2026-12-22T23:46:54+09:00",
+    "type": "新製品",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsを公開",
+    "summary": "RTS-Signal-Feedsを新しく公開しました。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "新製品"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/233dc08d854c75044fb14ac298b2053a16a29ecc",
+    "article_score": 0.468,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-a0c35075c72c",
     "source_id": "nobutakayamauchi/Ultimate-Loop@e654be65c22b00a0082efe3aed59e0b9957d2c49",
     "captured_at": "2026-12-22T21:26:00+09:00",
@@ -149,6 +251,23 @@
     ],
     "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/e654be65c22b00a0082efe3aed59e0b9957d2c49",
     "article_score": 0.329,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-6fe65269713b",
+    "source_id": "nobutakayamauchi/RTS-Signal-Feeds@08c37b4aaa40c06a7ec2f70a8ef59db0a1534050",
+    "captured_at": "2026-12-22T21:24:47+09:00",
+    "type": "機能追加",
+    "project": "RTS-Signal-Feeds",
+    "title": "RTS-Signal-Feedsに機能を追加",
+    "summary": "RTS-Signal-Feedsで新しい機能を使えるようにしました。",
+    "tags": [
+      "RTS-Signal-Feeds",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/RTS-Signal-Feeds/commit/08c37b4aaa40c06a7ec2f70a8ef59db0a1534050",
+    "article_score": 0.351,
     "article_candidate": false,
     "review_status": "pending"
   },
