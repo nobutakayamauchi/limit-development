@@ -1,6 +1,62 @@
 [
   {
     "kind": "UPDATE",
+    "id": "upd-bda7d5f98ef1",
+    "date": "2026-12-27",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-bda7d5f98ef1"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-15d048e4f442",
+    "date": "2026-12-27",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-15d048e4f442"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-a31f56589b32",
+    "date": "2026-12-27",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-a31f56589b32"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-d72c339133cb",
+    "date": "2026-12-27",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-d72c339133cb"
+  },
+  {
+    "kind": "UPDATE",
     "id": "upd-b65a104c2da4",
     "date": "2026-12-25",
     "title": "RTS-Signal-Feedsを改善",
@@ -950,6 +1006,21 @@
       "研究・検証"
     ],
     "href": "../updates/#u-upd-aca76de85bed"
+  },
+  {
+    "kind": "JOURNAL",
+    "id": "journal-2026-12-27",
+    "date": "2026-12-27",
+    "title": "rts-dev-protocolを改善、ほか3件",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『Ultimate-Loopを改善』、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "project": "Ultimate-Loop, rts-dev-protocol",
+    "type": "開発日誌",
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../journal/2026-12-27.html"
   },
   {
     "kind": "JOURNAL",

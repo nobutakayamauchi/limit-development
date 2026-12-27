@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "rts-dev-protocolを改善、ほか3件",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『Ultimate-Loopを改善』、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "update_ids": [
+      "upd-bda7d5f98ef1",
+      "upd-15d048e4f442",
+      "upd-a31f56589b32",
+      "upd-d72c339133cb"
+    ],
+    "projects": [
+      "Ultimate-Loop",
+      "rts-dev-protocol"
+    ],
+    "types": [
+      "機能変更"
+    ],
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更"
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "RTS-Signal-Feedsを改善、ほか4件",
     "summary": "RTS-Signal-Feedsの使い勝手や安定性に関わる変更を行いました。 同じ1時間内の関連変更1件も、この更新にまとめています。 同じ日の開発記録として、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』、『Ultimate-Loopを改善』もまとめています。",

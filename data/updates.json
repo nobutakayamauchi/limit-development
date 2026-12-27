@@ -1,5 +1,73 @@
 [
   {
+    "id": "upd-bda7d5f98ef1",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@16e08ae73c3f59094e3bde6a00bc7136e948e129",
+    "captured_at": "2026-12-27T15:12:32+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/16e08ae73c3f59094e3bde6a00bc7136e948e129",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-15d048e4f442",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@c9f2d654d0ea0fc0ec54af50aceba28613cc15a8",
+    "captured_at": "2026-12-27T15:12:19+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/c9f2d654d0ea0fc0ec54af50aceba28613cc15a8",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-a31f56589b32",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@1e756e900f00cb5a4cddacb7050c01920c76b550",
+    "captured_at": "2026-12-27T14:42:02+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/1e756e900f00cb5a4cddacb7050c01920c76b550",
+    "article_score": 0.256,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-d72c339133cb",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@0ef0d37ef13febdcf3857dd48ae7eb55712dbee4",
+    "captured_at": "2026-12-27T14:40:59+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/0ef0d37ef13febdcf3857dd48ae7eb55712dbee4",
+    "article_score": 0.25,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-b65a104c2da4",
     "source_id": "nobutakayamauchi/RTS-Signal-Feeds@980ee6c3400b0843e80c80766490c7214c6b7e15",
     "captured_at": "2026-12-25T14:52:33+09:00",
