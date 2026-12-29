@@ -11,8 +11,8 @@ CSS = '''
 def _write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True); path.write_text(text, encoding='utf-8')
 
-def _page(title, body):
-    return f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><style>{CSS}</style></head><body>{body}</body></html>'
+def _page(title, body, extra_css=''):
+    return f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><style>{CSS}{extra_css}</style></head><body>{body}</body></html>'
 
 def render_site(output_dir, updates, articles, journals, checked_at):
     out=Path(output_dir); data=out/'data'; data.mkdir(parents=True,exist_ok=True)
@@ -23,21 +23,26 @@ def render_site(output_dir, updates, articles, journals, checked_at):
     _write(data/'status.json',json.dumps({'checked_at':checked_at,'window_updates':len(updates)},ensure_ascii=False,indent=2))
 
     rows=[]
-    for u in updates[:12]:
+    for index, u in enumerate(updates):
         t=u.captured_at[11:16] if len(u.captured_at)>=16 else ''
+        if index >= 12:
+            t = u.captured_at[:16].replace('T', ' ')
         art=next((a for a in articles if a.update_id==u.id),None)
         link=f'<a class="cta" href="../articles/{escape(art.id)}.html">詳しく見る</a>' if art else ''
         rows.append(f'<article class="update" id="u-{escape(u.id)}"><div class="meta"><span>{escape(t)}</span><span class="badge">{escape(u.type)}</span><span>{escape(u.project)}</span></div><h3>{escape(u.title)}</h3><p>{escape(u.summary)}</p>{link}</article>')
     jrows=''.join(f'<a class="journal" href="../journal/{escape(j.date)}.html"><small>{escape(j.date)}</small><b>{escape(j.title)}</b></a>' for j in journals[:5])
     checked=checked_at.replace('T',' ')[:16]
     body=f'<main class="shell"><section class="board"><header class="top"><div><div class="brand">LIMIT OVER DEVELOPMENT / WEB OPEN FOUNDRY</div><h1>更新情報</h1><div class="sub">仕事から生まれた変更を、一般向けの言葉で。</div></div><div class="online"><div><span class="dot">●</span> FOUNDRY ONLINE</div><div class="sub">最終確認 {escape(checked)}</div></div></header><div class="hero-note"><strong>仕事してください。公開直前まで、こっちでやっときます。</strong></div><div class="grid"><section class="panel"><h2>LATEST UPDATES</h2>{"".join(rows) or "<p class=sub>意味のある変更はまだありません。監視を継続しています。</p>"}</section><aside class="panel"><h2>開発日誌</h2>{jrows or "<p class=sub>日誌はまだありません。</p>"}<a class="cta" href="../archive/">それ以前を検索</a></aside></div></section></main>'
-    _write(out/'updates/index.html',_page('更新情報 | LIMIT OVER DEVELOPMENT',body))
+    # The archive indexes every update. Reveal older entries only via their fragment.
+    update_css = ('.update:nth-of-type(n+13):not(:target){display:none}'
+                  '.update:target{background:var(--wash);scroll-margin-top:16px}')
+    _write(out/'updates/index.html',_page('更新情報 | LIMIT OVER DEVELOPMENT',body,update_css))
 
     update_map={u.id:u for u in updates}
     review_rows=[]
     for a in articles:
         sns=build_sns_drafts(update_map[a.update_id])
-        public_body=f'<main class="shell"><section class="board article"><div class="brand">LIMIT OVER DEVELOPMENT / ARTICLE</div><h1>{escape(a.title)}</h1><p><strong>{escape(a.dek)}</strong></p><p>{escape(a.body)}</p><a class="cta" href="../../updates/">更新情報へ戻る</a></section></main>'
+        public_body=f'<main class="shell"><section class="board article"><div class="brand">LIMIT OVER DEVELOPMENT / ARTICLE</div><h1>{escape(a.title)}</h1><p><strong>{escape(a.dek)}</strong></p><p>{escape(a.body)}</p><a class="cta" href="../updates/">更新情報へ戻る</a></section></main>'
         _write(out/f'articles/{a.id}.html',_page(a.title,public_body))
         review_rows.append(f'<article class="update"><div class="meta"><span class="badge">記事候補</span><span>{escape(a.project)}</span></div><h3><a href="../articles/{escape(a.id)}.html">{escape(a.title)}</a></h3><p>{escape(a.dek)}</p><div class="review"><strong>SNS draft</strong><div class="sub">{escape(sns["x"])}</div></div></article>')
 

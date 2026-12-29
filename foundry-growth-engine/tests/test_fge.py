@@ -60,6 +60,20 @@ class FGETest(unittest.TestCase):
             idx = json.loads(Path(td,'data/search-index.json').read_text(encoding='utf-8'))
             self.assertTrue(any(x['kind']=='JOURNAL' for x in idx))
             self.assertTrue(any(x['kind']=='ARTICLE' for x in idx))
+            article = Path(td, f'articles/{articles[0].id}.html').read_text(encoding='utf-8')
+            self.assertIn('href="../updates/"', article)
+
+    def test_all_indexed_updates_retain_fragment_targets_beyond_latest_twelve(self):
+        updates = [build_update(self.ev(str(i), f'add feature {i}'), {}) for i in range(15)]
+        with tempfile.TemporaryDirectory() as td:
+            render_site(td, updates, [], [], '2026-08-19T11:00+09:00')
+            html = Path(td, 'updates/index.html').read_text(encoding='utf-8')
+            idx = json.loads(Path(td, 'data/search-index.json').read_text(encoding='utf-8'))
+            self.assertEqual(len(idx), 15)
+            for entry in idx:
+                target = entry['href'].split('#')[1]
+                self.assertEqual(html.count(f'id="{target}"'), 1)
+            self.assertIn('.update:nth-of-type(n+13):not(:target)', html)
 
     def test_no_change_rebuild_only_changes_status_time(self):
         u = build_update(self.ev('same','fix bug'), {})
