@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Ultimate-Loopを改善、ほか2件",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "update_ids": [
+      "upd-1f39a3941eda",
+      "upd-81f3d60ec2c3",
+      "upd-72c407718bb1"
+    ],
+    "projects": [
+      "Ultimate-Loop",
+      "rts-dev-protocol"
+    ],
+    "types": [
+      "機能変更"
+    ],
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "rts-dev-protocolに機能を追加、ほか3件",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。 同じ日の開発記録として、『Ultimate-Loopを検証』、『Ultimate-Loopを改善』、『rts-dev-protocolを改善』もまとめています。",
+    "update_ids": [
+      "upd-00fb676274a0",
+      "upd-7cae98a60cfe",
+      "upd-84d30ba6cfb9",
+      "upd-c2ca48e9a00b"
+    ],
+    "projects": [
+      "Ultimate-Loop",
+      "rts-dev-protocol"
+    ],
+    "types": [
+      "機能変更",
+      "機能追加",
+      "研究・検証"
+    ],
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更",
+      "機能追加",
+      "研究・検証"
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "rts-dev-protocolを改善、ほか3件",
     "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『Ultimate-Loopを改善』、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",

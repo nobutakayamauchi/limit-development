@@ -1,5 +1,124 @@
 [
   {
+    "id": "upd-1f39a3941eda",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@c90f3b41d94ccaf9aa7954e844290b85e0b0ac16",
+    "captured_at": "2026-12-29T09:12:18+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/c90f3b41d94ccaf9aa7954e844290b85e0b0ac16",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-81f3d60ec2c3",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@3c5ec810e49f000e1132e3f4786272330875701a",
+    "captured_at": "2026-12-29T09:12:12+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/3c5ec810e49f000e1132e3f4786272330875701a",
+    "article_score": 0.343,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-72c407718bb1",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@e323bb048c0e69c221fa5b99cbe78d17c921a045",
+    "captured_at": "2026-12-29T02:56:03+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/e323bb048c0e69c221fa5b99cbe78d17c921a045",
+    "article_score": 0.172,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-00fb676274a0",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@f79acbcaf5b99230531907b9ef84f0e6e76c23bc",
+    "captured_at": "2026-12-28T23:33:26+09:00",
+    "type": "機能追加",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/f79acbcaf5b99230531907b9ef84f0e6e76c23bc",
+    "article_score": 0.271,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-7cae98a60cfe",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@19a9131539375975166ae74be146c0123e324275",
+    "captured_at": "2026-12-28T23:33:25+09:00",
+    "type": "研究・検証",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/19a9131539375975166ae74be146c0123e324275",
+    "article_score": 0.313,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-84d30ba6cfb9",
+    "source_id": "nobutakayamauchi/Ultimate-Loop@cacc1a96f1fb43f30df41efbfe242b5419588184",
+    "captured_at": "2026-12-28T15:25:31+09:00",
+    "type": "機能変更",
+    "project": "Ultimate-Loop",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/Ultimate-Loop/commit/cacc1a96f1fb43f30df41efbfe242b5419588184",
+    "article_score": 0.176,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "upd-c2ca48e9a00b",
+    "source_id": "nobutakayamauchi/rts-dev-protocol@529e856f53bb2ddf72cb0032aeb416941c9ec845",
+    "captured_at": "2026-12-28T15:25:31+09:00",
+    "type": "機能変更",
+    "project": "rts-dev-protocol",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/rts-dev-protocol/commit/529e856f53bb2ddf72cb0032aeb416941c9ec845",
+    "article_score": 0.169,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-bda7d5f98ef1",
     "source_id": "nobutakayamauchi/rts-dev-protocol@16e08ae73c3f59094e3bde6a00bc7136e948e129",
     "captured_at": "2026-12-27T15:12:32+09:00",

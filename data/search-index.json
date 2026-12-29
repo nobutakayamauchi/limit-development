@@ -1,6 +1,104 @@
 [
   {
     "kind": "UPDATE",
+    "id": "upd-1f39a3941eda",
+    "date": "2026-12-29",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-1f39a3941eda"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-81f3d60ec2c3",
+    "date": "2026-12-29",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-81f3d60ec2c3"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-72c407718bb1",
+    "date": "2026-12-29",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-72c407718bb1"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-00fb676274a0",
+    "date": "2026-12-28",
+    "title": "rts-dev-protocolに機能を追加",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。",
+    "project": "rts-dev-protocol",
+    "type": "機能追加",
+    "tags": [
+      "rts-dev-protocol",
+      "機能追加"
+    ],
+    "href": "../updates/#u-upd-00fb676274a0"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-7cae98a60cfe",
+    "date": "2026-12-28",
+    "title": "Ultimate-Loopを検証",
+    "summary": "Ultimate-Loopが実際の利用条件で成立するか検証しました。",
+    "project": "Ultimate-Loop",
+    "type": "研究・検証",
+    "tags": [
+      "Ultimate-Loop",
+      "研究・検証"
+    ],
+    "href": "../updates/#u-upd-7cae98a60cfe"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-84d30ba6cfb9",
+    "date": "2026-12-28",
+    "title": "Ultimate-Loopを改善",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。",
+    "project": "Ultimate-Loop",
+    "type": "機能変更",
+    "tags": [
+      "Ultimate-Loop",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-84d30ba6cfb9"
+  },
+  {
+    "kind": "UPDATE",
+    "id": "upd-c2ca48e9a00b",
+    "date": "2026-12-28",
+    "title": "rts-dev-protocolを改善",
+    "summary": "rts-dev-protocolの使い勝手や安定性に関わる変更を行いました。",
+    "project": "rts-dev-protocol",
+    "type": "機能変更",
+    "tags": [
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../updates/#u-upd-c2ca48e9a00b"
+  },
+  {
+    "kind": "UPDATE",
     "id": "upd-bda7d5f98ef1",
     "date": "2026-12-27",
     "title": "rts-dev-protocolを改善",
@@ -1006,6 +1104,38 @@
       "研究・検証"
     ],
     "href": "../updates/#u-upd-aca76de85bed"
+  },
+  {
+    "kind": "JOURNAL",
+    "id": "journal-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Ultimate-Loopを改善、ほか2件",
+    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "project": "Ultimate-Loop, rts-dev-protocol",
+    "type": "開発日誌",
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更"
+    ],
+    "href": "../journal/2026-12-29.html"
+  },
+  {
+    "kind": "JOURNAL",
+    "id": "journal-2026-12-28",
+    "date": "2026-12-28",
+    "title": "rts-dev-protocolに機能を追加、ほか3件",
+    "summary": "rts-dev-protocolで新しい機能を使えるようにしました。 同じ日の開発記録として、『Ultimate-Loopを検証』、『Ultimate-Loopを改善』、『rts-dev-protocolを改善』もまとめています。",
+    "project": "Ultimate-Loop, rts-dev-protocol",
+    "type": "開発日誌",
+    "tags": [
+      "Ultimate-Loop",
+      "rts-dev-protocol",
+      "機能変更",
+      "機能追加",
+      "研究・検証"
+    ],
+    "href": "../journal/2026-12-28.html"
   },
   {
     "kind": "JOURNAL",
