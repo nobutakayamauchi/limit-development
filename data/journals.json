@@ -1,24 +1,29 @@
 [
   {
     "date": "2026-12-29",
-    "title": "Ultimate-Loopを改善、ほか2件",
-    "summary": "Ultimate-Loopの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
+    "title": "FOUNDRY GROWTH ENGINEに機能を追加、ほか3件",
+    "summary": "FOUNDRY GROWTH ENGINEに機能を追加しました。 仕事のあとに『今日の投稿を考える』という別の仕事を増やさないための仕組みです。 同じ日の開発記録として、『Ultimate-Loopを改善』、『rts-dev-protocolを改善』、『Ultimate-Loopを改善』もまとめています。",
     "update_ids": [
+      "upd-e90766d9d7a1",
       "upd-1f39a3941eda",
       "upd-81f3d60ec2c3",
       "upd-72c407718bb1"
     ],
     "projects": [
+      "FOUNDRY GROWTH ENGINE",
       "Ultimate-Loop",
       "rts-dev-protocol"
     ],
     "types": [
-      "機能変更"
+      "機能変更",
+      "機能追加"
     ],
     "tags": [
+      "FOUNDRY GROWTH ENGINE",
       "Ultimate-Loop",
       "rts-dev-protocol",
-      "機能変更"
+      "機能変更",
+      "機能追加"
     ]
   },
   {

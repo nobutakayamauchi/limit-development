@@ -1,5 +1,22 @@
 [
   {
+    "id": "upd-e90766d9d7a1",
+    "source_id": "nobutakayamauchi/limit-development@f12b52597fb00b877a000647f0a2d290ddc6b330",
+    "captured_at": "2026-12-29T12:20:06+09:00",
+    "type": "機能追加",
+    "project": "FOUNDRY GROWTH ENGINE",
+    "title": "FOUNDRY GROWTH ENGINEに機能を追加",
+    "summary": "FOUNDRY GROWTH ENGINEに機能を追加しました。 仕事のあとに『今日の投稿を考える』という別の仕事を増やさないための仕組みです。",
+    "tags": [
+      "FOUNDRY GROWTH ENGINE",
+      "機能追加"
+    ],
+    "raw_evidence_ref": "https://github.com/nobutakayamauchi/limit-development/commit/f12b52597fb00b877a000647f0a2d290ddc6b330",
+    "article_score": 0.433,
+    "article_candidate": false,
+    "review_status": "pending"
+  },
+  {
     "id": "upd-1f39a3941eda",
     "source_id": "nobutakayamauchi/Ultimate-Loop@c90f3b41d94ccaf9aa7954e844290b85e0b0ac16",
     "captured_at": "2026-12-29T09:12:18+09:00",
