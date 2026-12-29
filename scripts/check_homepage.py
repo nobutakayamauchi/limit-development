@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
@@ -81,11 +82,10 @@ def main() -> None:
     ]:
         assert text in index or text in js, f"missing adopted copy: {text}"
 
-    # FGE live boards are progressive enhancement: static fallback remains usable
-    # before the first reviewed publish creates /data, /updates and generated journal pages.
+    # Keep the published UPDATE index available even if the live feed fails.
     for marker in ('id="updateFeed"', 'id="journalFeed"', 'id="updateAllLink"', 'id="journalIndexLink"'):
         assert marker in index, f"missing FGE homepage hook: {marker}"
-    assert 'href="status.html"' in index, "UPDATE fallback link must remain valid before FGE publish"
+    assert 'id="updateAllLink" href="updates/"' in index, "UPDATE should link to the update index"
     for literal in (
         "data/updates.json",
         "data/journals.json",
@@ -151,6 +151,22 @@ def main() -> None:
     # The rail's ALL INDEX is a real shelf, not a fake reset button.
     assert "window.location.href='works/'" in js, "ALL INDEX must open works/"
     works = (ROOT / "works/index.html").read_text(encoding="utf-8")
+    assert 'href="works/#in-progress"' in index.split("</header>")[0], "missing header shortcut"
+    assert 'id="in-progress"' in works.split('id="cards"')[0], "missing projects above catalog"
+    assert 'href="#catalog"' in works and 'id="catalog"' in works, "missing jump to catalog"
+    # Relative catalog URLs are shared with the homepage and resolve from the same root.
+    assert "new URL('../',document.baseURI)" in works and ",catalogBase)" in works
+    catalog = ROOT / "data/catalog.json"
+    if catalog.is_file():
+        for item in json.loads(catalog.read_text(encoding="utf-8")):
+            ref = item.get("url") or item.get("salesUrl")
+            if not ref or item.get("status") == "hidden":
+                continue
+            parsed = urlparse(ref)
+            if parsed.scheme or parsed.netloc:
+                continue
+            target = ROOT / parsed.path
+            assert (target / "index.html" if target.is_dir() else target).is_file(), f"broken catalog URL: {ref}"
     # The public shelf now loads the editorial catalog; cards are not all inline.
     for literal in ('id="cards"', "INVOICE PAYMENT OPS", "fetch('../data/catalog.json'",
                     "renderCards(items.filter(x=>x&&x.status!=='hidden'))",
