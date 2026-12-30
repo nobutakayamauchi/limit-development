@@ -1,12 +1,22 @@
 from __future__ import annotations
 
+import sys
+
+
+def _preview_option_present() -> bool:
+    # Also protect malformed preview attempts before argparse can echo user data.
+    return any(arg.startswith("--pre") for arg in sys.argv[1:])
+
+
+if __name__ == "__main__" and _preview_option_present():
+    sys.dont_write_bytecode = True
+
 import argparse
 from datetime import datetime
 import json
 from pathlib import Path
 import re
 import subprocess
-import sys
 import uuid
 from zoneinfo import ZoneInfo
 
@@ -130,13 +140,23 @@ def _commit_exact_file(root: Path, path: Path, message: str) -> str:
     return sha
 
 
+class SessionParser(argparse.ArgumentParser):
+    def error(self, message):
+        # argparse can echo arbitrary values for unknown options or invalid choices.
+        if _preview_option_present():
+            self.exit(2, "FGE_DAY_SESSION_ERROR: invalid preview arguments\n")
+        super().error(message)
+
+
 def _parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(
+    parser = SessionParser(
         description="Persist one FGE DAY SESSION checkpoint as fge.work-record/v0."
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
     def add_common(p: argparse.ArgumentParser) -> None:
+        # Require an exact --preview while preserving legacy save invocations.
+        p.allow_abbrev = not _preview_option_present()
         p.add_argument("--repo", default=".")
         p.add_argument("--records-dir", default=".fge/records")
         p.add_argument("--project", required=True)
@@ -159,7 +179,9 @@ def _parse_args() -> argparse.Namespace:
         p.add_argument("--result")
         p.add_argument("--next-action")
         p.add_argument("--open-loop", action="append", default=[])
-        p.add_argument("--commit", action="store_true", help="commit only the new Work Record and return a commit SHA")
+        mode = p.add_mutually_exclusive_group()
+        mode.add_argument("--commit", action="store_true", help="commit only the new Work Record and return a commit SHA")
+        mode.add_argument("--preview", action="store_true", help="check draft inputs without reading or saving a ledger")
 
     checkpoint = sub.add_parser("checkpoint", help="ここまで保存 / keep session open")
     add_common(checkpoint)
@@ -184,15 +206,7 @@ def _parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def main() -> int:
-    args = _parse_args()
-    root = _git_root(args.repo)
-    captured = _now(args.timezone)
-    session_id = args.session or f"day_{captured.strftime('%Y-%m-%d')}_{_slug(args.project)}"
-    existing = _load_session_records(root, args.records_dir, session_id)
-    _ensure_open(existing, session_id)
-    sequence = _next_sequence(existing)
-
+def _operation(args: argparse.Namespace) -> tuple[str, str, str, str]:
     if args.command == "article":
         record_type = "ARTICLE_CHECKPOINT"
         intent = INTENT_FORCE_ARTICLE
@@ -213,6 +227,42 @@ def main() -> int:
         raise DaySessionError(f"media_state {media_state} requires at least one --media-ref")
     if args.command == "end-day" and media_state == "INCOMPLETE":
         raise DaySessionError("END_DAY cannot seal while required media is INCOMPLETE")
+    return record_type, intent, session_state, media_state
+
+
+def _preview(args: argparse.Namespace) -> dict:
+    fields = [args.project, args.summary, args.source_adapter, *args.media_ref, *args.evidence_ref]
+    if args.session is not None:
+        fields.append(args.session)
+    if any(not value.strip() for value in fields):
+        raise DaySessionError("empty required preview field or reference")
+    record_type, intent, _, media_state = _operation(args)
+    # Only enum values and constants. A proposed END_DAY has not sealed a session.
+    return {
+        "status": "PREVIEW_ONLY",
+        "record_type": record_type,
+        "source_type": args.source_type,
+        "explicit_intent": intent,
+        "media_state": media_state,
+        "ledger_checked": False,
+        "saved": False,
+        "sealed": False,
+    }
+
+
+def main() -> int:
+    args = _parse_args()
+    if args.preview:
+        print(json.dumps(_preview(args)))
+        return 0
+
+    root = _git_root(args.repo)
+    captured = _now(args.timezone)
+    session_id = args.session or f"day_{captured.strftime('%Y-%m-%d')}_{_slug(args.project)}"
+    existing = _load_session_records(root, args.records_dir, session_id)
+    _ensure_open(existing, session_id)
+    sequence = _next_sequence(existing)
+    record_type, intent, session_state, media_state = _operation(args)
 
     token = uuid.uuid4().hex[:10]
     record_id = f"wr_{captured.strftime('%Y%m%d_%H%M%S')}_{sequence:03d}_{token}"
