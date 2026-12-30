@@ -409,28 +409,5 @@
       "機能変更",
       "機能追加"
     ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "limit-developmentを改善、ほか1件",
-    "summary": "limit-developmentの使い勝手や安定性に関わる変更を行いました。 同じ日の開発記録として、『FOUNDRY GROWTH ENGINEを検証』もまとめています。",
-    "update_ids": [
-      "upd-9cad5bba756d",
-      "upd-aca76de85bed"
-    ],
-    "projects": [
-      "FOUNDRY GROWTH ENGINE",
-      "limit-development"
-    ],
-    "types": [
-      "機能変更",
-      "研究・検証"
-    ],
-    "tags": [
-      "FOUNDRY GROWTH ENGINE",
-      "limit-development",
-      "機能変更",
-      "研究・検証"
-    ]
   }
 ]

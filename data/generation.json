@@ -6,8 +6,8 @@
   "journal_generator": "journal-generator-v0.4-reader",
   "daily_intent_input": "daily-intents.limit-development.jsonl",
   "approved_daily_intents": 1,
-  "expanded_journal_pages": 16,
-  "checked_at": "2026-12-30T15:31+09:00",
+  "expanded_journal_pages": 15,
+  "checked_at": "2026-12-31T00:12+09:00",
   "repositories": [
     ".",
     "/tmp/fge-sources/Audience-Miner",
@@ -41,8 +41,8 @@
     "/tmp/fge-sources/x-ads-bridge"
   ],
   "git_only": true,
-  "evidence_count": 100,
-  "public_update_count": 80,
+  "evidence_count": 98,
+  "public_update_count": 78,
   "article_candidates": 0,
-  "journal_days": 16
+  "journal_days": 15
 }

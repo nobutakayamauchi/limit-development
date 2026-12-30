@@ -1324,39 +1324,5 @@
     "article_score": 0.333,
     "article_candidate": false,
     "review_status": "pending"
-  },
-  {
-    "id": "upd-9cad5bba756d",
-    "source_id": "nobutakayamauchi/limit-development@f93d9b77e74f0ee5dc2bef1455ee1725db930c9e",
-    "captured_at": "2026-11-30T19:28:50+09:00",
-    "type": "機能変更",
-    "project": "limit-development",
-    "title": "limit-developmentを改善",
-    "summary": "limit-developmentの使い勝手や安定性に関わる変更を行いました。",
-    "tags": [
-      "limit-development",
-      "機能変更"
-    ],
-    "raw_evidence_ref": "https://github.com/nobutakayamauchi/limit-development/commit/f93d9b77e74f0ee5dc2bef1455ee1725db930c9e",
-    "article_score": 0.347,
-    "article_candidate": false,
-    "review_status": "pending"
-  },
-  {
-    "id": "upd-aca76de85bed",
-    "source_id": "nobutakayamauchi/limit-development@341031be6389ce169527e8f29fb9d07249a0c815",
-    "captured_at": "2026-11-30T19:27:11+09:00",
-    "type": "研究・検証",
-    "project": "FOUNDRY GROWTH ENGINE",
-    "title": "FOUNDRY GROWTH ENGINEを検証",
-    "summary": "FOUNDRY GROWTH ENGINEを検証しました。 仕事の記録から、更新情報・記事・開発日誌・SNS投稿案まで整え、公開前レビューまで準備する投稿支援ツールです。",
-    "tags": [
-      "FOUNDRY GROWTH ENGINE",
-      "研究・検証"
-    ],
-    "raw_evidence_ref": "https://github.com/nobutakayamauchi/limit-development/commit/341031be6389ce169527e8f29fb9d07249a0c815",
-    "article_score": 0.301,
-    "article_candidate": false,
-    "review_status": "pending"
   }
 ]
